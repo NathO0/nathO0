@@ -2,7 +2,7 @@
 
 ## 👨‍💻 About Me
 
-I am Nathaniel Ong, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
+I am Nathaniel Ong, with a decent knowledge for coding and working with database management. I have experience on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
 
 ---
 
