@@ -49,4 +49,4 @@ New Era University
 ## 📫 You May Reach Me At
 
 - 💼 **LinkedIn:** [LinkedIn profile link](https://www.linkedin.com/in/nathaniel-ong-a840893ab)
-- 📧 **Email:** [juandelacruz@gmail.com](mailto:nathanielong01@gmail.com)
+- 📧 **Email:** [nathanielong01@gmail.com](mailto:nathanielong01@gmail.com)
